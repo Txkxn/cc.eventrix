@@ -9,6 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>
+/* Anti-FOUC for logo */
+.logo-recreated { opacity: 0; transition: opacity 0.2s; }
+</style>
 </head>
 <body>
 
@@ -135,6 +139,13 @@
     </div>
   </div>
 </footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const logos = document.querySelectorAll('.logo-recreated');
+  logos.forEach(l => l.style.opacity = '1');
+});
+</script>
 
 </body>
 </html>
