@@ -202,3 +202,47 @@ p{margin-bottom:1em}
 .section-head p:last-child {
   margin-bottom: 0;
 }
+
+/* ---------- GMS Event Logo Styling ---------- */
+.logo-text-sub {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.logo-text-sub strong {
+  font-weight: 800;
+  letter-spacing: 0;
+}
+/* Remove the old red-x hover effect since we're not using it anymore */
+.logo-text-sub .red-x {
+  color: inherit !important;
+}
+
+/* ---------- GMS Event Logo Refinements ---------- */
+.logo-text-sub {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #111;
+}
+.logo-text-sub strong {
+  font-weight: 800;
+  font-family: var(--font-head); /* Use the Plus Jakarta Sans for that bold impact */
+  letter-spacing: 0;
+}
+
+/* ---------- 'by GMS' Logo Refinements ---------- */
+.logo-text-sub {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: none; /* Removed uppercase so 'by' looks natural */
+  color: #111;
+}
+.logo-text-sub strong {
+  font-weight: 800;
+  font-family: var(--font-head);
+  letter-spacing: -0.01em;
+}
