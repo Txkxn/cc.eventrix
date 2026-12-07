@@ -1,0 +1,2226 @@
+ q PROJECT DUMP ===
+
+=========================================
+FILE: about.html
+=========================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About - Coffee Connect Middle East 2027</title>
+<meta name="description" content="Learn about Coffee Connect Middle East 2027, the international B2B platform connecting the global coffee industry with the Middle East.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Anti-FOUC for logo */
+.logo-recreated { opacity: 0; transition: opacity 0.2s; }
+</style>
+</head>
+<body>
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-group">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+    <div class="announcement-group" aria-hidden="true">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+  </div>
+</div>
+
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-recreated">
+      <span class="logo-top-row">
+        <span class="logo-text-main">Coffee Connect</span>
+        <span class="logo-divider">|</span>
+        <span class="logo-date-inline">12–14 OCT 2027</span>
+      </span>
+      <span class="logo-text-sub">by <strong>GMS</strong></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="exhibit.html">Exhibit</a>
+      <a href="visit.html">Visit</a>
+      <a href="venue.html">Venue &amp; Travel</a>
+      <a href="contact.html">Contact</a>
+      <a href="exhibit.html" class="btn btn-primary">Book a Stand</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">About the Exhibition</span>
+    <h1>Where Origin Meets Opportunity</h1>
+    <p>Coffee Connect Middle East is a dedicated international business platform designed to connect coffee-producing nations with the rapidly evolving coffee markets of the Middle East.</p>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="split">
+      <div>
+        <h2 style="margin-bottom:24px">The Middle East's Growing Market</h2>
+        <p class="lead">As coffee consumption, specialty cafés and premium hospitality experiences continue to gain momentum across the GCC, the region presents significant opportunities for international producers, exporters, manufacturers and brands.</p>
+        <p>Hosted at Expo Centre Sharjah, the exhibition brings together the entire coffee value chain, creating a dynamic marketplace for sourcing, business development, knowledge exchange and industry networking.</p>
+        <p>Combining a comprehensive trade exhibition with an international conference, expert panel discussions and live barista competitions, Coffee Connect Middle East offers an integrated platform for businesses looking to enter new markets, strengthen distribution networks and expand their regional presence.</p>
+      </div>
+      <img src="assets/emirati.jpg" style="width:100%; height:100%; min-height:400px; object-fit:cover; border-radius:8px;" alt="Coffee Connect">
+    </div>
+  </div>
+</section>
+
+<section class="section section-white">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Four Pillars</span>
+      <h2>The Coffee Connect Platform</h2>
+    </div>
+    <div class="grid-4">
+      <div class="pillar">
+        <div class="num">01</div>
+        <h3>International B2B Trade Exhibition</h3>
+        <p>Explore a comprehensive showcase of the global coffee industry, featuring coffee-producing countries, green bean suppliers, specialty and commercial roasters, brewing equipment manufacturers, packaging companies and allied product providers.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">02</div>
+        <h3>International Conference</h3>
+        <p>Gain insights from leading industry experts, business leaders, coffee professionals and market specialists. Explore emerging opportunities and global trade developments.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">03</div>
+        <h3>Industry Panel Discussions</h3>
+        <p>Engage in thought-provoking discussions on key industry challenges including coffee sourcing, global pricing trends, sustainability, supply chain resilience and private-label development.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">04</div>
+        <h3>Live Barista Competitions</h3>
+        <p>Experience the art and science of coffee preparation as talented regional and international baristas demonstrate their skills in espresso preparation, latte art and signature beverage creation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Why Attend</span>
+      <h2>Your Gateway to the Region's Coffee Business</h2>
+    </div>
+    <div class="grid-2">
+      <div>
+        <ul class="checklist">
+          <li>Connect with international coffee producers, suppliers and buyers.</li>
+          <li>Explore new sourcing and distribution opportunities.</li>
+          <li>Discover the latest coffee products, technologies and equipment.</li>
+          <li>Build partnerships with regional importers, distributors and hospitality groups.</li>
+          <li>Gain valuable market intelligence from industry leaders.</li>
+          <li>Showcase your brand to a targeted international trade audience.</li>
+        </ul>
+        <div class="btn-group" style="margin-top:32px">
+          <a href="exhibit.html" class="btn btn-primary">Discover Exhibition Opportunities</a>
+          <a href="visit.html" class="btn btn-outline">Register to Visit</a>
+        </div>
+      </div>
+      <img src="assets/more emirati.jpg" style="width:100%; height:100%; min-height:400px; object-fit:cover; border-radius:8px;" alt="Coffee Connect">
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-recreated" style="margin-bottom:24px;">
+        <span class="logo-top-row">
+          <span class="logo-text-main" style="color:#FFF;">Coffee Connect</span>
+          <span class="logo-divider" style="color:var(--copper);">|</span>
+          <span class="logo-date-inline" style="color:var(--copper);">12–14 OCT 2027</span>
+        </span>
+        <span class="logo-text-sub" style="color:#A6988A;">by <strong>GMS</strong></span>
+      </a>
+        <p style="font-size:14px;max-width:300px;">Where the Global Coffee Industry Meets to Do Business. 12–14 October 2027 · Expo Centre Sharjah, UAE.</p>
+      </div>
+      <div>
+        <h4>Event</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="exhibit.html">Exhibit</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="conference.html">Conference &amp; Panels</a></li>
+          <li><a href="barista.html">Barista Championship</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plan</h4>
+        <ul>
+          <li><a href="venue.html">Venue &amp; Travel</a></li>
+          <li><a href="visit.html">Trade Visitor Pass</a></li>
+          <li><a href="exhibit.html">Book a Stand</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@coffeeconnectme.com">info@coffeeconnectme.com</a></li>
+          <li><a href="contact.html">All enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 Coffee Connect Middle East. All Rights Reserved.</span>
+      <span>Expo Centre Sharjah, UAE</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const logos = document.querySelectorAll('.logo-recreated');
+  logos.forEach(l => l.style.opacity = '1');
+});
+</script>
+
+</body>
+</html>
+
+=========================================
+FILE: barista.html
+=========================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barista Championship - Coffee Connect Middle East 2027</title>
+<meta name="description" content="Experience live barista competitions at Coffee Connect Middle East 2027. Discover espresso challenges, signature drinks and latte art competitions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Anti-FOUC for logo */
+.logo-recreated { opacity: 0; transition: opacity 0.2s; }
+</style>
+</head>
+<body>
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-group">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+    <div class="announcement-group" aria-hidden="true">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+  </div>
+</div>
+
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-recreated">
+      <span class="logo-top-row">
+        <span class="logo-text-main">Coffee Connect</span>
+        <span class="logo-divider">|</span>
+        <span class="logo-date-inline">12–14 OCT 2027</span>
+      </span>
+      <span class="logo-text-sub">by <strong>GMS</strong></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="exhibit.html">Exhibit</a>
+      <a href="visit.html">Visit</a>
+      <a href="venue.html">Venue &amp; Travel</a>
+      <a href="contact.html">Contact</a>
+      <a href="exhibit.html" class="btn btn-primary">Book a Stand</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">Barista Championship</span>
+    <h1>Precision. Craft. Creativity.</h1>
+    <p>The Coffee Connect Barista Arena — where talent meets technique and passion takes centre stage.</p>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="split">
+      <div>
+        <h2 style="margin-bottom:24px">The Coffee Connect Barista Arena</h2>
+        <p class="lead">The Coffee Connect Barista Arena celebrates the skill, creativity and technical excellence of the coffee industry's most talented professionals.</p>
+        <p>Across three exciting days, regional and international baristas will take the stage to demonstrate their expertise, compete in engaging challenges and showcase the art of coffee preparation before live audiences and a panel of experienced industry judges.</p>
+        <p>From precision espresso extraction to creative signature beverages and intricate latte art, the Barista Arena promises an engaging experience for competitors, coffee enthusiasts and industry professionals alike.</p>
+      </div>
+      <img src="assets/more emirati.jpg" style="width:100%; height:100%; min-height:400px; object-fit:cover; border-radius:8px;" alt="Coffee Connect">
+    </div>
+  </div>
+</section>
+
+<section class="section section-white">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Competition Highlights</span>
+      <h2>Three Days of Competition</h2>
+    </div>
+    <div class="grid-3">
+      <div class="pillar">
+        <div class="num">01</div>
+        <h3>Espresso & Milk Beverage Challenge</h3>
+        <p>A showcase of technical precision and consistency, where competitors demonstrate their expertise in espresso extraction, milk texturing and beverage preparation.</p>
+        <p style="font-size:14px;color:var(--grey);margin-top:16px">Judging focuses on technical execution, sensory balance, consistency and presentation.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">02</div>
+        <h3>Signature Drink Showdown</h3>
+        <p>Creativity takes the spotlight as competitors develop distinctive coffee-based beverages using innovative ingredients, flavours and preparation techniques.</p>
+        <p style="font-size:14px;color:var(--grey);margin-top:16px">A celebration of originality, flavour combinations and contemporary coffee mixology.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">03</div>
+        <h3>Latte Art Throwdown</h3>
+        <p>A fast-paced competition testing the precision, control and creativity of baristas as they create impressive latte art designs under competitive conditions.</p>
+        <p style="font-size:14px;color:var(--grey);margin-top:16px">Speed, symmetry, contrast and artistic execution will be under the spotlight.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="split">
+      <img src="assets/Exhibition 3.avif" style="width:100%; height:100%; min-height:400px; object-fit:cover; border-radius:8px;" alt="Coffee Connect">
+      <div>
+        <span class="eyebrow">Why Participate?</span>
+        <h2 style="margin-bottom:24px">Showcase Your Skills</h2>
+        <ul class="checklist">
+          <li>Showcase your professional barista skills.</li>
+          <li>Gain recognition within the international coffee community.</li>
+          <li>Connect with leading coffee brands and industry professionals.</li>
+          <li>Demonstrate creativity and technical expertise.</li>
+          <li>Compete and learn in an international industry environment.</li>
+        </ul>
+        <div class="btn-group" style="margin-top:32px">
+          <a href="contact.html" class="btn btn-primary">Register as a Competitor</a>
+        </div>
+        <p style="font-size:13px;font-style:italic;color:var(--grey);margin-top:16px">Competition formats, eligibility criteria and registration details will be announced separately.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Partner with the Barista Arena</h2>
+    <p>Position your brand at the heart of the action. The Barista Arena offers exciting branding and sponsorship opportunities for coffee brands, equipment manufacturers, and ingredient suppliers.</p>
+    <div class="btn-group">
+      <a href="contact.html" class="btn btn-primary">Sponsor the Barista Arena</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-recreated" style="margin-bottom:24px;">
+        <span class="logo-top-row">
+          <span class="logo-text-main" style="color:#FFF;">Coffee Connect</span>
+          <span class="logo-divider" style="color:var(--copper);">|</span>
+          <span class="logo-date-inline" style="color:var(--copper);">12–14 OCT 2027</span>
+        </span>
+        <span class="logo-text-sub" style="color:#A6988A;">by <strong>GMS</strong></span>
+      </a>
+        <p style="font-size:14px;max-width:300px;">Where the Global Coffee Industry Meets to Do Business. 12–14 October 2027 · Expo Centre Sharjah, UAE.</p>
+      </div>
+      <div>
+        <h4>Event</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="exhibit.html">Exhibit</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="conference.html">Conference &amp; Panels</a></li>
+          <li><a href="barista.html">Barista Championship</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plan</h4>
+        <ul>
+          <li><a href="venue.html">Venue &amp; Travel</a></li>
+          <li><a href="visit.html">Trade Visitor Pass</a></li>
+          <li><a href="exhibit.html">Book a Stand</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@coffeeconnectme.com">info@coffeeconnectme.com</a></li>
+          <li><a href="contact.html">All enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 Coffee Connect Middle East. All Rights Reserved.</span>
+      <span>Expo Centre Sharjah, UAE</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const logos = document.querySelectorAll('.logo-recreated');
+  logos.forEach(l => l.style.opacity = '1');
+});
+</script>
+
+</body>
+</html>
+
+=========================================
+FILE: conference.html
+=========================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conference & Panels - Coffee Connect Middle East 2027</title>
+<meta name="description" content="Explore global coffee trade, specialty coffee, sustainability, technology and industry trends at the Coffee Connect Middle East Conference.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Anti-FOUC for logo */
+.logo-recreated { opacity: 0; transition: opacity 0.2s; }
+</style>
+</head>
+<body>
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-group">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+    <div class="announcement-group" aria-hidden="true">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+  </div>
+</div>
+
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-recreated">
+      <span class="logo-top-row">
+        <span class="logo-text-main">Coffee Connect</span>
+        <span class="logo-divider">|</span>
+        <span class="logo-date-inline">12–14 OCT 2027</span>
+      </span>
+      <span class="logo-text-sub">by <strong>GMS</strong></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="exhibit.html">Exhibit</a>
+      <a href="visit.html">Visit</a>
+      <a href="venue.html">Venue &amp; Travel</a>
+      <a href="contact.html">Contact</a>
+      <a href="exhibit.html" class="btn btn-primary">Book a Stand</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">Conference & Panels</span>
+    <h1>Insights Driving the Business of Coffee</h1>
+    <p>Knowledge. Perspectives. Opportunities.</p>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-head">
+      <p class="lead">The Coffee Connect Middle East Conference and Panel Series brings together industry leaders, international experts, coffee professionals and business decision-makers to examine the developments shaping the global coffee industry.</p>
+      <p>Taking place alongside the exhibition from 12–14 October 2027, the conference will provide a platform for knowledge exchange, industry dialogue and strategic discussions on emerging market opportunities, international trade and the future of coffee commerce.</p>
+      <p>From farm-to-market supply chains to specialty coffee expansion, sustainability and technological innovation, the programme is designed to deliver relevant insights for businesses operating across the coffee value chain.</p>
+    </div>
+    
+    <div class="grid-2">
+      <div class="pillar">
+        <div class="num">01</div>
+        <h3>Global Coffee Supply & International Trade</h3>
+        <p>Explore opportunities to strengthen direct trade relationships between coffee-producing regions in India, Africa and Latin America and the growing roasting and consumption markets of the Middle East.</p>
+        <ul class="checklist" style="margin-top:20px">
+          <li>Global coffee sourcing and trade dynamics</li>
+          <li>Producer-to-roaster partnerships</li>
+          <li>Supply chain challenges and opportunities</li>
+          <li>International export and distribution strategies</li>
+        </ul>
+      </div>
+      <div class="pillar">
+        <div class="num">02</div>
+        <h3>The GCC Specialty Coffee Boom</h3>
+        <p>Understand the changing coffee culture across the GCC and the opportunities emerging from the growth of specialty cafés, premium beverages and evolving consumer expectations.</p>
+        <ul class="checklist" style="margin-top:20px">
+          <li>Growth of specialty coffee in the UAE and Saudi Arabia</li>
+          <li>Changing consumer preferences</li>
+          <li>Café business models and profitability</li>
+          <li>Franchise expansion and market opportunities</li>
+        </ul>
+      </div>
+      <div class="pillar">
+        <div class="num">03</div>
+        <h3>Sustainability & Responsible Sourcing</h3>
+        <p>Examine the industry's transition towards more responsible sourcing, sustainable production and environmentally conscious business practices.</p>
+        <ul class="checklist" style="margin-top:20px">
+          <li>Sustainable coffee production</li>
+          <li>Responsible sourcing and traceability</li>
+          <li>International environmental regulations</li>
+          <li>Carbon-conscious roasting and packaging</li>
+        </ul>
+      </div>
+      <div class="pillar">
+        <div class="num">04</div>
+        <h3>Technology, Innovation & Automation</h3>
+        <p>Discover how technology is transforming coffee production, roasting, retail and hospitality operations.</p>
+        <ul class="checklist" style="margin-top:20px">
+          <li>AI-enabled roasting and quality control</li>
+          <li>Smart brewing and espresso technologies</li>
+          <li>Automated coffee kiosks and vending</li>
+          <li>Digital café management solutions</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Become Part of the Conversation</h2>
+    <p>We welcome industry professionals, business leaders, researchers and subject-matter experts to contribute to the Coffee Connect Middle East Conference and Panel Series.</p>
+    <div class="btn-group">
+      <a href="contact.html" class="btn btn-primary">Submit a Speaker Proposal</a>
+      <a href="contact.html" class="btn btn-light">Download Preliminary Agenda</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-recreated" style="margin-bottom:24px;">
+        <span class="logo-top-row">
+          <span class="logo-text-main" style="color:#FFF;">Coffee Connect</span>
+          <span class="logo-divider" style="color:var(--copper);">|</span>
+          <span class="logo-date-inline" style="color:var(--copper);">12–14 OCT 2027</span>
+        </span>
+        <span class="logo-text-sub" style="color:#A6988A;">by <strong>GMS</strong></span>
+      </a>
+        <p style="font-size:14px;max-width:300px;">Where the Global Coffee Industry Meets to Do Business. 12–14 October 2027 · Expo Centre Sharjah, UAE.</p>
+      </div>
+      <div>
+        <h4>Event</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="exhibit.html">Exhibit</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="conference.html">Conference &amp; Panels</a></li>
+          <li><a href="barista.html">Barista Championship</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plan</h4>
+        <ul>
+          <li><a href="venue.html">Venue &amp; Travel</a></li>
+          <li><a href="visit.html">Trade Visitor Pass</a></li>
+          <li><a href="exhibit.html">Book a Stand</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@coffeeconnectme.com">info@coffeeconnectme.com</a></li>
+          <li><a href="contact.html">All enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 Coffee Connect Middle East. All Rights Reserved.</span>
+      <span>Expo Centre Sharjah, UAE</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const logos = document.querySelectorAll('.logo-recreated');
+  logos.forEach(l => l.style.opacity = '1');
+});
+</script>
+
+</body>
+</html>
+
+=========================================
+FILE: contact.html
+=========================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact - Coffee Connect Middle East 2027</title>
+<meta name="description" content="Contact the Coffee Connect Middle East 2027 team for exhibition, visitor, conference, barista, and sponsorship enquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Anti-FOUC for logo */
+.logo-recreated { opacity: 0; transition: opacity 0.2s; }
+</style>
+</head>
+<body>
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-group">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+    <div class="announcement-group" aria-hidden="true">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+  </div>
+</div>
+
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-recreated">
+      <span class="logo-top-row">
+        <span class="logo-text-main">Coffee Connect</span>
+        <span class="logo-divider">|</span>
+        <span class="logo-date-inline">12–14 OCT 2027</span>
+      </span>
+      <span class="logo-text-sub">by <strong>GMS</strong></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="exhibit.html">Exhibit</a>
+      <a href="visit.html">Visit</a>
+      <a href="venue.html">Venue &amp; Travel</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="exhibit.html" class="btn btn-primary">Book a Stand</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">Contact</span>
+    <h1>Let's Connect and Build Business Together</h1>
+    <p>Whether you are interested in exhibiting, visiting, participating in the conference, or exploring sponsorship opportunities, our team is ready to assist.</p>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="split">
+      
+      <div>
+        <h2 style="margin-bottom:32px">Contact Our Team</h2>
+        
+        <div style="margin-bottom:32px">
+          <h3 style="font-size:20px;margin-bottom:8px">Exhibition Enquiries</h3>
+          <p style="margin-bottom:0;color:var(--grey)">For stand bookings, country pavilions and exhibition participation.</p>
+        </div>
+        
+        <div style="margin-bottom:32px">
+          <h3 style="font-size:20px;margin-bottom:8px">Visitor Enquiries</h3>
+          <p style="margin-bottom:0;color:var(--grey)">For trade visitor registration and hosted buyer participation.</p>
+        </div>
+        
+        <div style="margin-bottom:32px">
+          <h3 style="font-size:20px;margin-bottom:8px">Conference & Speaker Enquiries</h3>
+          <p style="margin-bottom:0;color:var(--grey)">For speaker proposals, conference participation and panel discussions.</p>
+        </div>
+        
+        <div style="margin-bottom:32px">
+          <h3 style="font-size:20px;margin-bottom:8px">Barista Championship Enquiries</h3>
+          <p style="margin-bottom:0;color:var(--grey)">For competitor registrations and Barista Arena participation.</p>
+        </div>
+        
+        <div style="margin-bottom:32px">
+          <h3 style="font-size:20px;margin-bottom:8px">Sponsorship & Partnership Enquiries</h3>
+          <p style="margin-bottom:0;color:var(--grey)">For brand visibility, sponsorship packages and strategic collaborations.</p>
+        </div>
+        
+        <div>
+          <h3 style="font-size:20px;margin-bottom:8px">General Enquiries</h3>
+          <p style="margin-bottom:0;color:var(--grey)">For media, marketing and other event-related information.</p>
+        </div>
+      </div>
+
+      <div style="background:var(--white);padding:48px;border-radius:var(--radius);border:1px solid var(--line);box-shadow:0 12px 32px rgba(74,31,11,.04)">
+        <h3 style="margin-bottom:24px">Send a Message</h3>
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-row">
+            <div class="form-group"><label>First Name</label><input type="text" required></div>
+            <div class="form-group"><label>Last Name</label><input type="text" required></div>
+          </div>
+          <div class="form-group"><label>Business Email</label><input type="email" required></div>
+          <div class="form-group"><label>Company Name</label><input type="text" required></div>
+          <div class="form-group">
+            <label>Reason for Contact</label>
+            <select>
+              <option>Exhibition / Book a Stand</option>
+              <option>Visitor Registration</option>
+              <option>Conference & Speakers</option>
+              <option>Barista Championship</option>
+              <option>Sponsorship & Partnerships</option>
+              <option>General Enquiry</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message</label><textarea required></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-recreated" style="margin-bottom:24px;">
+        <span class="logo-top-row">
+          <span class="logo-text-main" style="color:#FFF;">Coffee Connect</span>
+          <span class="logo-divider" style="color:var(--copper);">|</span>
+          <span class="logo-date-inline" style="color:var(--copper);">12–14 OCT 2027</span>
+        </span>
+        <span class="logo-text-sub" style="color:#A6988A;">by <strong>GMS</strong></span>
+      </a>
+        <p style="font-size:14px;max-width:300px;">Where the Global Coffee Industry Meets to Do Business. 12–14 October 2027 · Expo Centre Sharjah, UAE.</p>
+      </div>
+      <div>
+        <h4>Event</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="exhibit.html">Exhibit</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="conference.html">Conference &amp; Panels</a></li>
+          <li><a href="barista.html">Barista Championship</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plan</h4>
+        <ul>
+          <li><a href="venue.html">Venue &amp; Travel</a></li>
+          <li><a href="visit.html">Trade Visitor Pass</a></li>
+          <li><a href="exhibit.html">Book a Stand</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@coffeeconnectme.com">info@coffeeconnectme.com</a></li>
+          <li><a href="contact.html">All enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 Coffee Connect Middle East. All Rights Reserved.</span>
+      <span>Expo Centre Sharjah, UAE</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const logos = document.querySelectorAll('.logo-recreated');
+  logos.forEach(l => l.style.opacity = '1');
+});
+</script>
+
+</body>
+</html>
+
+=========================================
+FILE: exhibit.html
+=========================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exhibit - Coffee Connect Middle East 2027</title>
+<meta name="description" content="Showcase your coffee brand at Coffee Connect Middle East 2027. Connect with importers, distributors and hospitality buyers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Anti-FOUC for logo */
+.logo-recreated { opacity: 0; transition: opacity 0.2s; }
+</style>
+</head>
+<body>
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-group">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+    <div class="announcement-group" aria-hidden="true">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+  </div>
+</div>
+
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-recreated">
+      <span class="logo-top-row">
+        <span class="logo-text-main">Coffee Connect</span>
+        <span class="logo-divider">|</span>
+        <span class="logo-date-inline">12–14 OCT 2027</span>
+      </span>
+      <span class="logo-text-sub">by <strong>GMS</strong></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="exhibit.html" class="active">Exhibit</a>
+      <a href="visit.html">Visit</a>
+      <a href="venue.html">Venue &amp; Travel</a>
+      <a href="contact.html">Contact</a>
+      <a href="exhibit.html" class="btn btn-primary">Book a Stand</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">Exhibit</span>
+    <h1>Position Your Brand at the Centre of Middle East Coffee Trade</h1>
+    <p>Expand your market. Connect with buyers. Grow your business.</p>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="split">
+      <div>
+        <h2 style="margin-bottom:24px">Why Exhibit?</h2>
+        <p class="lead">Coffee Connect Middle East 2027 provides an international platform for coffee brands, producers, exporters, manufacturers and allied industry businesses seeking to establish or expand their presence in the Middle East.</p>
+        <p>Showcase your products, connect with qualified trade buyers, explore distribution partnerships and engage directly with key decision-makers from across the regional and international coffee ecosystem.</p>
+        <div class="btn-group" style="margin-top:32px">
+          <a href="#enquiry" class="btn btn-primary">Request Floor Plan & Rate Card</a>
+        </div>
+      </div>
+      <img src="assets/Exhibition 3.avif" style="width:100%; height:100%; min-height:400px; object-fit:cover; border-radius:8px;" alt="Coffee Connect">
+    </div>
+  </div>
+</section>
+
+<section class="section section-white">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Exhibitor Profile</span>
+      <h2>Who Should Exhibit?</h2>
+      <p class="lead" style="max-width:680px;margin:0 auto">Coffee Connect Middle East welcomes businesses from across the coffee value chain and allied industries.</p>
+    </div>
+    <div class="grid-2">
+      <div class="pillar">
+        <h3>Coffee Producers & Roasters</h3>
+        <ul class="checklist" style="margin-top:16px">
+          <li>Green coffee beans and coffee estates</li>
+          <li>Single-origin and specialty coffee</li>
+          <li>Roasted coffee and commercial blends</li>
+          <li>Instant, soluble and decaffeinated coffee</li>
+          <li>Coffee exporters and international coffee boards</li>
+        </ul>
+      </div>
+      <div class="pillar">
+        <h3>Machinery & Equipment</h3>
+        <ul class="checklist" style="margin-top:16px">
+          <li>Commercial espresso machines</li>
+          <li>Industrial and specialty coffee roasters</li>
+          <li>Coffee grinders and brewing equipment</li>
+          <li>Batch brewers and filtration systems</li>
+          <li>Vending machines and automated solutions</li>
+        </ul>
+      </div>
+      <div class="pillar">
+        <h3>Ingredients & Allied Products</h3>
+        <ul class="checklist" style="margin-top:16px">
+          <li>Coffee syrups, sauces and flavourings</li>
+          <li>Dairy and plant-based milk alternatives</li>
+          <li>Cocoa, chocolate and artisanal teas</li>
+          <li>Bakery and café food products</li>
+          <li>Café ingredients and consumables</li>
+        </ul>
+      </div>
+      <div class="pillar">
+        <h3>Packaging & Technology</h3>
+        <ul class="checklist" style="margin-top:16px">
+          <li>Sustainable coffee packaging</li>
+          <li>Coffee cups, lids, valves and pouches</li>
+          <li>Café management and POS software</li>
+          <li>Inventory and supply chain management</li>
+          <li>Smart coffee technology and automation</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="split">
+      <img src="assets/Exhibition pic.jpg" style="width:100%; height:100%; min-height:400px; object-fit:cover; border-radius:8px;" alt="Coffee Connect">
+      <div>
+        <span class="eyebrow">National Pavilions</span>
+        <h2 style="margin-bottom:24px">Take Your Country's Coffee Industry to New Markets</h2>
+        <p>Coffee Connect Middle East welcomes international trade associations, coffee boards, export promotion organisations, government agencies and industry groups to participate through dedicated country and institutional pavilions.</p>
+        <p>Provide your country's coffee businesses with a platform to showcase their products, explore export opportunities and connect with buyers across the Middle East.</p>
+        <div class="btn-group" style="margin-top:32px">
+          <a href="#enquiry" class="btn btn-outline">Enquire About National Pavilion Participation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="enquiry" class="section section-white">
+  <div class="container">
+    <div class="split">
+      <div>
+        <h2 style="margin-bottom:24px">Secure Your Exhibition Space Early</h2>
+        <p>Put your brand in front of the right audience and take advantage of the business opportunities offered by the Middle East's growing coffee market.</p>
+        <p style="font-weight:600;color:var(--copper)">Exhibition space is allocated on a first-come, first-served basis, subject to availability.</p>
+        <div class="card" style="margin-top:32px;padding:24px">
+          <h3 style="margin-bottom:16px">Exhibition Space Options</h3>
+          <ul class="checklist">
+            <li>Shell Scheme Stands</li>
+            <li>Raw Exhibition Space</li>
+            <li>Customised Country Pavilions</li>
+            <li>Group and Association Participation</li>
+            <li>Sponsorship and Branding Opportunities</li>
+          </ul>
+        </div>
+      </div>
+      <div style="background:var(--cream);padding:40px;border-radius:var(--radius);border:1px solid var(--line)">
+        <h3 style="margin-bottom:24px">Exhibitor Enquiry</h3>
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-group"><label>Company Name</label><input type="text" required></div>
+          <div class="form-row">
+            <div class="form-group"><label>Contact Name</label><input type="text" required></div>
+            <div class="form-group"><label>Country</label><input type="text" required></div>
+          </div>
+          <div class="form-group"><label>Email</label><input type="email" required></div>
+          <div class="form-group">
+            <label>Preferred Stand Size</label>
+            <select>
+              <option>Shell Scheme (9 sqm)</option>
+              <option>Shell Scheme (18 sqm)</option>
+              <option>Raw Space (36 sqm+)</option>
+              <option>Country Pavilion</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Product Category</label><input type="text"></div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Request Rate Card</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-recreated" style="margin-bottom:24px;">
+        <span class="logo-top-row">
+          <span class="logo-text-main" style="color:#FFF;">Coffee Connect</span>
+          <span class="logo-divider" style="color:var(--copper);">|</span>
+          <span class="logo-date-inline" style="color:var(--copper);">12–14 OCT 2027</span>
+        </span>
+        <span class="logo-text-sub" style="color:#A6988A;">by <strong>GMS</strong></span>
+      </a>
+        <p style="font-size:14px;max-width:300px;">Where the Global Coffee Industry Meets to Do Business. 12–14 October 2027 · Expo Centre Sharjah, UAE.</p>
+      </div>
+      <div>
+        <h4>Event</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="exhibit.html">Exhibit</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="conference.html">Conference &amp; Panels</a></li>
+          <li><a href="barista.html">Barista Championship</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plan</h4>
+        <ul>
+          <li><a href="venue.html">Venue &amp; Travel</a></li>
+          <li><a href="visit.html">Trade Visitor Pass</a></li>
+          <li><a href="exhibit.html">Book a Stand</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@coffeeconnectme.com">info@coffeeconnectme.com</a></li>
+          <li><a href="contact.html">All enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 Coffee Connect Middle East. All Rights Reserved.</span>
+      <span>Expo Centre Sharjah, UAE</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const logos = document.querySelectorAll('.logo-recreated');
+  logos.forEach(l => l.style.opacity = '1');
+});
+</script>
+
+</body>
+</html>
+
+=========================================
+FILE: index.html
+=========================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coffee Connect Middle East 2027 | International Coffee Exhibition UAE</title>
+<meta name="description" content="Join Coffee Connect Middle East 2027, 12–14 October at Expo Centre Sharjah. Discover global coffee brands, equipment, trade opportunities, conferences and barista competitions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Anti-FOUC for logo */
+.logo-recreated { opacity: 0; transition: opacity 0.2s; }
+</style>
+</head>
+<body>
+
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-group">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+    <div class="announcement-group" aria-hidden="true">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-recreated">
+      <span class="logo-top-row">
+        <span class="logo-text-main">Coffee Connect</span>
+        <span class="logo-divider">|</span>
+        <span class="logo-date-inline">12–14 OCT 2027</span>
+      </span>
+      <span class="logo-text-sub">by <strong>GMS</strong></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="exhibit.html">Exhibit</a>
+      <a href="visit.html">Visit</a>
+      <a href="venue.html">Venue &amp; Travel</a>
+      <a href="contact.html">Contact</a>
+      <a href="exhibit.html" class="btn btn-primary">Book a Stand</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" style="background-image: url('assets/World-of-Coffee-Exhibition-1.jpg'); background-size: cover; background-position: center;">
+  <div class="hero-overlay" style="background: linear-gradient(to top, rgba(20,8,3,0.9) 0%, rgba(20,8,3,0.4) 100%);"></div>
+  <div class="container hero-inner">
+    <h1>Connecting the Global Coffee Industry with the Middle East</h1>
+    <div class="btn-group" style="justify-content: center; margin-top: 32px;">
+      <a href="exhibit.html" class="btn btn-primary">Book Exhibition Space</a>
+      <a href="visit.html" class="btn btn-light">Register to Visit</a>
+    </div>
+  </div>
+</section>
+
+<section class="date-banner">
+  <div class="container">
+    <p class="date-text">12–14 October 2027</p>
+    <p class="location-text">Expo Centre Sharjah, UAE</p>
+  </div>
+</section>
+
+<section class="section section-cream" style="padding-top: 60px; padding-bottom: 60px;">
+  <div class="container" style="max-width: 900px; text-align: center;">
+    <p class="lead" style="font-size: 24px; color: var(--brown); font-weight: 600; margin-bottom: 16px;">Three days. One industry. Unlimited business opportunities.</p>
+    <p style="font-size: 18px; margin-bottom: 0;">Coffee Connect Middle East 2027 is the region's dedicated B2B trade exhibition, bringing the global coffee value chain together under one roof at Expo Centre Sharjah.</p>
+  </div>
+</section>
+
+<section class="partners">
+  <div class="container">
+    <div class="partners-grid">
+      <div><div class="label">Strategic Partner</div><div class="name">Sharjah Chamber of Commerce &amp; Industry</div></div>
+      <div><div class="label">Association Partner</div><div class="name">FICCI</div></div>
+      <div><div class="label">Venue Partner</div><div class="name">Expo Centre Sharjah</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div><span class="num">3</span><span class="lbl">Days of B2B Trade &amp; Networking</span></div>
+      <div><span class="num">5,000+</span><span class="lbl">Expected Trade Buyers</span></div>
+      <div><span class="num">200+</span><span class="lbl">Expected Exhibiting Brands</span></div>
+      <div><span class="num">30+</span><span class="lbl">Countries Represented</span></div>
+    </div>
+    
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">About the Exhibition</span>
+      <h2>Where Origin Meets Opportunity</h2>
+    </div>
+    <div class="split">
+      <div>
+        <p class="lead">Coffee Connect Middle East is a dedicated international business platform designed to connect coffee-producing nations with the rapidly evolving coffee markets of the Middle East.</p>
+        <p>As coffee consumption, specialty cafés and premium hospitality experiences continue to gain momentum across the GCC, the region presents significant opportunities for international producers, exporters, manufacturers and brands.</p>
+        <p>Hosted at Expo Centre Sharjah, the exhibition brings together the entire coffee value chain — a dynamic marketplace for sourcing, business development, knowledge exchange and industry networking.</p>
+        <p>Combining a comprehensive trade exhibition with an international conference, expert panel discussions and live barista competitions, Coffee Connect Middle East offers an integrated platform for businesses entering new markets, strengthening distribution networks and expanding regional presence.</p>
+      </div>
+      <div class="ph-box" style="min-height:440px"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-white">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Four Pillars</span>
+      <h2>The Coffee Connect Platform</h2>
+    </div>
+    <div class="grid-4">
+      <div class="pillar">
+        <div class="num">01</div>
+        <h3>International B2B Trade Exhibition</h3>
+        <p>A comprehensive showcase of the global coffee industry — coffee-producing countries, green bean suppliers, roasters, equipment manufacturers, packaging and allied products.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">02</div>
+        <h3>International Conference</h3>
+        <p>Insights from industry experts, business leaders and market specialists on emerging opportunities, global trade and consumer trends.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">03</div>
+        <h3>Industry Panel Discussions</h3>
+        <p>Thought-provoking sessions on sourcing, pricing, sustainability, supply chain resilience, private-label development and GCC café expansion.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">04</div>
+        <h3>Live Barista Competitions</h3>
+        <p>Regional and international baristas demonstrating espresso preparation, latte art and signature beverage creation live on stage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Why Coffee Connect Middle East</span>
+      <h2>Your Gateway to the Region's Coffee Business Opportunities</h2>
+    </div>
+    <div class="split">
+      <div>
+        <ul class="checklist">
+          <li>Connect with international coffee producers, suppliers and buyers.</li>
+          <li>Explore new sourcing and distribution opportunities.</li>
+          <li>Discover the latest coffee products, technologies and equipment.</li>
+          <li>Build partnerships with regional importers, distributors and hospitality groups.</li>
+          <li>Gain market intelligence from industry leaders.</li>
+          <li>Showcase your brand to a targeted international trade audience.</li>
+        </ul>
+        <div class="btn-group" style="margin-top:32px">
+          <a href="exhibit.html" class="btn btn-primary">Discover Exhibition Opportunities</a>
+          <a href="visit.html" class="btn btn-outline">Register to Visit</a>
+        </div>
+      </div>
+      <img src="assets/stands.jpg" style="width:100%; height:440px; object-fit:cover; border-radius:8px;" alt="Coffee networking">
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Ready to Enter the Middle East Coffee Market?</h2>
+    <p>Showcase your brand, meet regional buyers and develop new business opportunities.</p>
+    <div class="btn-group">
+      <a href="exhibit.html" class="btn btn-primary">Book Your Stand</a>
+      <a href="contact.html" class="btn btn-light">Download Event Brochure</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-recreated" style="margin-bottom:24px;">
+        <span class="logo-top-row">
+          <span class="logo-text-main" style="color:#FFF;">Coffee Connect</span>
+          <span class="logo-divider" style="color:var(--copper);">|</span>
+          <span class="logo-date-inline" style="color:var(--copper);">12–14 OCT 2027</span>
+        </span>
+        <span class="logo-text-sub" style="color:#A6988A;">by <strong>GMS</strong></span>
+      </a>
+        <p style="font-size:14px;max-width:300px;margin-top:8px">Where the Global Coffee Industry Meets to Do Business. 12–14 October 2027 · Expo Centre Sharjah, UAE.</p>
+      </div>
+      <div>
+        <h4>Event</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="exhibit.html">Exhibit</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="conference.html">Conference &amp; Panels</a></li>
+          <li><a href="barista.html">Barista Championship</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plan</h4>
+        <ul>
+          <li><a href="venue.html">Venue &amp; Travel</a></li>
+          <li><a href="visit.html">Trade Visitor Pass</a></li>
+          <li><a href="exhibit.html">Book a Stand</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@coffeeconnectme.com">info@coffeeconnectme.com</a></li>
+          <li><a href="contact.html">All enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 Coffee Connect Middle East. All Rights Reserved.</span>
+      <span>Expo Centre Sharjah, UAE</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const logos = document.querySelectorAll('.logo-recreated');
+  logos.forEach(l => l.style.opacity = '1');
+});
+</script>
+
+</body>
+</html>
+
+=========================================
+FILE: venue.html
+=========================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Venue & Travel - Coffee Connect Middle East 2027</title>
+<meta name="description" content="Plan your visit to Coffee Connect Middle East 2027 at Expo Centre Sharjah, UAE, from 12–14 October 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Anti-FOUC for logo */
+.logo-recreated { opacity: 0; transition: opacity 0.2s; }
+</style>
+</head>
+<body>
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-group">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+    <div class="announcement-group" aria-hidden="true">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+  </div>
+</div>
+
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-recreated">
+      <span class="logo-top-row">
+        <span class="logo-text-main">Coffee Connect</span>
+        <span class="logo-divider">|</span>
+        <span class="logo-date-inline">12–14 OCT 2027</span>
+      </span>
+      <span class="logo-text-sub">by <strong>GMS</strong></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="exhibit.html">Exhibit</a>
+      <a href="visit.html">Visit</a>
+      <a href="venue.html" class="active">Venue &amp; Travel</a>
+      <a href="contact.html">Contact</a>
+      <a href="exhibit.html" class="btn btn-primary">Book a Stand</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">Venue & Travel</span>
+    <h1>Visit Expo Centre Sharjah</h1>
+    <p>A strategic destination for international business.</p>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="split">
+      <div>
+        <h2 style="margin-bottom:24px">A Premier Exhibition Venue</h2>
+        <p class="lead">Coffee Connect Middle East 2027 will take place at Expo Centre Sharjah, one of the UAE's established exhibition and business event venues.</p>
+        <p>Strategically located in Sharjah, at the crossroads of Dubai and the Northern Emirates, the venue offers convenient access to major commercial centres, transport networks, hotels and hospitality facilities.</p>
+        <p>With modern exhibition halls, conference facilities and supporting infrastructure, Expo Centre Sharjah provides an ideal setting for international exhibitions, business meetings and industry networking.</p>
+      </div>
+      <img src="assets/Exhibition pic.jpg" style="width:100%; height:100%; min-height:400px; object-fit:cover; border-radius:8px;" alt="Coffee Connect">
+    </div>
+  </div>
+</section>
+
+<section class="section section-white">
+  <div class="container">
+    <div class="event-info" style="margin-bottom:56px;border-radius:var(--radius);box-shadow:0 4px 20px rgba(0,0,0,0.05)">
+      <div class="container">
+        <div class="event-info-grid">
+          <div><div class="lbl">Event</div><div class="val">Coffee Connect ME 2027</div></div>
+          <div><div class="lbl">Dates</div><div class="val">12–14 October 2027</div></div>
+          <div><div class="lbl">Venue</div><div class="val">Expo Centre Sharjah</div></div>
+          <div><div class="lbl">Address</div><div class="val">Al Taawun Street, Sharjah</div></div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="grid-3">
+      <div class="pillar">
+        <div class="num" style="font-size:28px;margin-bottom:24px;color:var(--copper)">By Air</div>
+        <p>Expo Centre Sharjah is accessible from both Dubai International Airport (DXB) and Sharjah International Airport (SHJ).</p>
+      </div>
+      <div class="pillar">
+        <div class="num" style="font-size:28px;margin-bottom:24px;color:var(--copper)">By Road</div>
+        <p>The venue is conveniently connected to major road networks serving Sharjah, Dubai and the Northern Emirates.</p>
+      </div>
+      <div class="pillar">
+        <div class="num" style="font-size:28px;margin-bottom:24px;color:var(--copper)">Accommodation</div>
+        <p>Visitors can choose from a range of hotels and accommodation options across Sharjah and neighbouring Dubai, catering to different budgets.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Plan Your Trip</h2>
+    <p>Make the most of your visit to Coffee Connect Middle East by planning your travel and accommodation in advance.</p>
+    <div class="btn-group">
+      <a href="#" class="btn btn-primary">Get Directions</a>
+      <a href="#" class="btn btn-light">Explore Accommodation</a>
+      <a href="visit.html" class="btn btn-light">Register to Visit</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-recreated" style="margin-bottom:24px;">
+        <span class="logo-top-row">
+          <span class="logo-text-main" style="color:#FFF;">Coffee Connect</span>
+          <span class="logo-divider" style="color:var(--copper);">|</span>
+          <span class="logo-date-inline" style="color:var(--copper);">12–14 OCT 2027</span>
+        </span>
+        <span class="logo-text-sub" style="color:#A6988A;">by <strong>GMS</strong></span>
+      </a>
+        <p style="font-size:14px;max-width:300px;">Where the Global Coffee Industry Meets to Do Business. 12–14 October 2027 · Expo Centre Sharjah, UAE.</p>
+      </div>
+      <div>
+        <h4>Event</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="exhibit.html">Exhibit</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="conference.html">Conference &amp; Panels</a></li>
+          <li><a href="barista.html">Barista Championship</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plan</h4>
+        <ul>
+          <li><a href="venue.html">Venue &amp; Travel</a></li>
+          <li><a href="visit.html">Trade Visitor Pass</a></li>
+          <li><a href="exhibit.html">Book a Stand</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@coffeeconnectme.com">info@coffeeconnectme.com</a></li>
+          <li><a href="contact.html">All enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 Coffee Connect Middle East. All Rights Reserved.</span>
+      <span>Expo Centre Sharjah, UAE</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const logos = document.querySelectorAll('.logo-recreated');
+  logos.forEach(l => l.style.opacity = '1');
+});
+</script>
+
+</body>
+</html>
+
+=========================================
+FILE: visit.html
+=========================================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visit - Coffee Connect Middle East 2027</title>
+<meta name="description" content="Register to visit Coffee Connect Middle East 2027 and discover international coffee suppliers, specialty coffee, machinery and business networking.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* Anti-FOUC for logo */
+.logo-recreated { opacity: 0; transition: opacity 0.2s; }
+</style>
+</head>
+<body>
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-group">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+    <div class="announcement-group" aria-hidden="true">
+      <div class="announcement-item"><span>Exhibitor Registrations Are Now Open</span> <span class="divider">|</span> <a href="exhibit.html">Book Your Stand</a></div>
+      <span class="dot"></span>
+      <div class="announcement-item"><span>Coffee Connect Middle East 2027</span></div>
+      <span class="dot"></span>
+    </div>
+  </div>
+</div>
+
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-recreated">
+      <span class="logo-top-row">
+        <span class="logo-text-main">Coffee Connect</span>
+        <span class="logo-divider">|</span>
+        <span class="logo-date-inline">12–14 OCT 2027</span>
+      </span>
+      <span class="logo-text-sub">by <strong>GMS</strong></span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="exhibit.html">Exhibit</a>
+      <a href="visit.html" class="active">Visit</a>
+      <a href="venue.html">Venue &amp; Travel</a>
+      <a href="contact.html">Contact</a>
+      <a href="exhibit.html" class="btn btn-primary">Book a Stand</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">Visit</span>
+    <h1>Source Smarter. Discover Innovations. Expand Your Network.</h1>
+    <p>Your destination for coffee industry connections at Coffee Connect Middle East 2027.</p>
+  </div>
+</section>
+
+<section class="section section-cream">
+  <div class="container">
+    <div class="split">
+      <div>
+        <h2 style="margin-bottom:24px">Who Should Attend?</h2>
+        <p class="lead">Coffee Connect Middle East is designed for professionals and decision-makers across the coffee, hospitality, foodservice and retail industries.</p>
+        <ul class="checklist" style="margin-top:24px">
+          <li>Café and Coffee Shop Owners</li>
+          <li>Coffee Roasters and Specialty Coffee Professionals</li>
+          <li>HoReCa Procurement Directors</li>
+          <li>Hotel, Restaurant and Catering Operators</li>
+          <li>Coffee Importers and Exporters</li>
+          <li>Regional Distributors and Wholesalers</li>
+          <li>Supermarket and Retail Category Managers</li>
+          <li>Green Coffee Traders and Quality Graders</li>
+        </ul>
+      </div>
+      <img src="assets/stands.jpg" style="width:100%; height:100%; min-height:400px; object-fit:cover; border-radius:8px;" alt="Coffee Connect">
+    </div>
+  </div>
+</section>
+
+<section class="section section-white">
+  <div class="container">
+    <div class="split">
+      <img src="assets/World-of-Coffee-Exhibition-1.jpg" style="width:100%; height:100%; min-height:400px; object-fit:cover; border-radius:8px;" alt="Coffee Connect">
+      <div>
+        <span class="eyebrow">Hosted Buyer Programme</span>
+        <h2 style="margin-bottom:24px">Make Every Meeting Count</h2>
+        <p>Turn your visit into meaningful business opportunities through our Hosted Buyer and B2B Matchmaking Programme.</p>
+        <p>The programme is designed to connect qualified buyers with relevant international suppliers through pre-arranged business meetings.</p>
+        <p>Whether you are sourcing green coffee beans, roasted coffee, machinery, ingredients or packaging solutions, the matchmaking programme helps you connect with businesses aligned with your purchasing needs.</p>
+        <p style="font-size:14px;font-style:italic;color:var(--grey);margin-top:16px">Hosted Buyer Programme participation is subject to eligibility and approval.</p>
+        <div class="btn-group" style="margin-top:32px">
+          <a href="#registration" class="btn btn-primary">Apply for the Hosted Buyer Programme</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="registration" class="section section-cream">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Plan Your Visit</span>
+      <h2>Register for Your Trade Visitor Pass</h2>
+    </div>
+    <div class="event-info" style="margin-bottom:48px;border-radius:var(--radius)">
+      <div class="container">
+        <div class="event-info-grid">
+          <div><div class="lbl">Event</div><div class="val">Coffee Connect ME 2027</div></div>
+          <div><div class="lbl">Dates</div><div class="val">12–14 October 2027</div></div>
+          <div><div class="lbl">Venue</div><div class="val">Expo Centre Sharjah</div></div>
+          <div><div class="lbl">Hours</div><div class="val">10:00 AM – 6:00 PM</div></div>
+        </div>
+      </div>
+    </div>
+    
+    <div style="max-width:600px;margin:0 auto;background:var(--white);padding:48px;border-radius:var(--radius);border:1px solid var(--line)">
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" required></div>
+          <div class="form-group"><label>Last Name</label><input type="text" required></div>
+        </div>
+        <div class="form-group"><label>Business Email</label><input type="email" required></div>
+        <div class="form-group"><label>Company Name</label><input type="text" required></div>
+        <div class="form-group"><label>Job Title</label><input type="text" required></div>
+        <div class="form-group">
+          <label>Industry</label>
+          <select>
+            <option>Café / Coffee Shop</option>
+            <option>Roastery</option>
+            <option>Hotel / Restaurant / Catering</option>
+            <option>Distributor / Wholesaler</option>
+            <option>Retail / Supermarket</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Register as Trade Visitor</button>
+      </form>
+      <p style="text-align:center;font-size:13px;color:var(--grey);margin-top:16px;margin-bottom:0">Admission is strictly for trade professionals.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-recreated" style="margin-bottom:24px;">
+        <span class="logo-top-row">
+          <span class="logo-text-main" style="color:#FFF;">Coffee Connect</span>
+          <span class="logo-divider" style="color:var(--copper);">|</span>
+          <span class="logo-date-inline" style="color:var(--copper);">12–14 OCT 2027</span>
+        </span>
+        <span class="logo-text-sub" style="color:#A6988A;">by <strong>GMS</strong></span>
+      </a>
+        <p style="font-size:14px;max-width:300px;">Where the Global Coffee Industry Meets to Do Business. 12–14 October 2027 · Expo Centre Sharjah, UAE.</p>
+      </div>
+      <div>
+        <h4>Event</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="exhibit.html">Exhibit</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="conference.html">Conference &amp; Panels</a></li>
+          <li><a href="barista.html">Barista Championship</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plan</h4>
+        <ul>
+          <li><a href="venue.html">Venue &amp; Travel</a></li>
+          <li><a href="visit.html">Trade Visitor Pass</a></li>
+          <li><a href="exhibit.html">Book a Stand</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@coffeeconnectme.com">info@coffeeconnectme.com</a></li>
+          <li><a href="contact.html">All enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 Coffee Connect Middle East. All Rights Reserved.</span>
+      <span>Expo Centre Sharjah, UAE</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const logos = document.querySelectorAll('.logo-recreated');
+  logos.forEach(l => l.style.opacity = '1');
+});
+</script>
+
+</body>
+</html>
+
+=========================================
+FILE: styles.css
+=========================================
+/* =========================================
+   COFFEE CONNECT MIDDLE EAST 2027
+   ========================================= */
+:root{
+  --brown:#4A1F0B;
+  --brown-ink:#2E1103;
+  --copper:#C58B5C;
+  --copper-dark:#A86B3E;
+  --cream:#F9F8F6;
+  --cream-2:#F2EBE3;
+  --line:#E6DFD6;
+  --grey:#8A7A6B;
+  --body:#3A2E26;
+  --white:#FFFFFF;
+  --red:#F32B21;
+  --radius:6px;
+  --max:1200px;
+  --font-body:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-head:'Plus Jakarta Sans', sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);font-size:17px;line-height:1.7;color:var(--body);background:var(--cream);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--copper-dark);text-decoration:none;transition:color .2s}
+a:hover{color:var(--brown)}
+.container{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* Typography */
+h1,h2,h3,h4{font-family:var(--font-head);color:var(--brown-ink);font-weight:700;line-height:1.15;letter-spacing:-.02em}
+h1{font-size:56px;font-weight:800} h2{font-size:42px} h3{font-size:26px} h4{font-size:20px}
+p{margin-bottom:1em}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--copper);margin-bottom:20px}
+.lead{font-size:20px;color:var(--body)}
+
+/* Buttons */
+.btn{display:inline-block;font-family:var(--font-body);font-size:15px;font-weight:600;padding:16px 32px;border-radius:var(--radius);border:1.5px solid transparent;cursor:pointer;transition:all .25s;text-align:center}
+.btn-primary{background:var(--copper);color:var(--white);border-color:var(--copper)}
+.btn-primary:hover{background:var(--brown);border-color:var(--brown);color:var(--white);transform:translateY(-2px)}
+.btn-dark{background:var(--brown);color:var(--white);border-color:var(--brown)}
+.btn-dark:hover{background:var(--copper);border-color:var(--copper);color:var(--white)}
+.btn-outline{background:transparent;color:var(--brown);border-color:var(--brown)}
+.btn-outline:hover{background:var(--brown);color:var(--white)}
+.btn-light{background:transparent;color:var(--cream);border-color:rgba(249,248,246,.4)}
+.btn-light:hover{background:var(--cream);color:var(--brown)}
+.btn-group{display:flex;gap:16px;flex-wrap:wrap}
+
+/* Header & Top Banner */
+.header-top{background:var(--brown);color:var(--cream);font-size:13px;padding:10px 0;text-align:center;letter-spacing:.05em;display:block !important}
+.header-top strong{color:var(--copper);font-weight:700}
+.site-header{background:rgba(255,255,255,.98);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:100}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:88px}
+
+/* Logo */
+.logo-recreated{display:flex;flex-direction:column;justify-content:center;text-decoration:none;gap:2px}
+.logo-text-main{font-family:var(--font-head);font-size:28px;font-weight:800;color:var(--brown);letter-spacing:-.03em;line-height:1}
+.logo-text-sub{font-family:var(--font-body);font-size:14px;font-weight:600;color:#111;line-height:1;transition:color .2s ease}
+.logo-recreated:hover .logo-text-sub{color:var(--red)}
+.logo-text-sub .red-x{color:var(--red) !important}
+.footer .logo-text-main{color:var(--white)}
+.footer .logo-text-sub{color:#A6988A}
+.footer .logo-recreated:hover .logo-text-sub{color:var(--red)}
+
+/* Nav */
+.nav{display:flex;align-items:center;gap:32px}
+.nav a{font-family:var(--font-body);font-size:15px;font-weight:600;color:var(--brown-ink)}
+.nav a:hover,.nav a.active{color:var(--copper)}
+.nav .btn{padding:12px 24px;font-size:14px}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.menu-toggle span{display:block;width:24px;height:2px;background:var(--brown);margin:5px 0;transition:.3s}
+
+/* Hero Video */
+.hero{position:relative;min-height:85vh;display:flex;align-items:center;background-color:var(--brown);overflow:hidden}
+.hero-bg-video{position:absolute;top:50%;left:50%;min-width:100%;min-height:100%;width:auto;height:auto;transform:translate(-50%,-50%);object-fit:cover;z-index:0}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top, rgba(20,8,3,.95) 0%, rgba(20,8,3,.4) 40%, rgba(20,8,3,.1) 100%);z-index:1}
+.hero-inner{padding:140px 0 100px;max-width:1000px;margin:0 auto;text-align:center;position:relative;z-index:3}
+.hero h1{color:var(--cream);font-size:72px;text-shadow:0 4px 12px rgba(0,0,0,.3);margin-bottom:0}
+
+/* Scrolling Date Banner */
+.date-banner{background-color:var(--brown-ink);color:var(--white);padding:24px 0;text-align:center;border-bottom:3px solid var(--copper)}
+.date-banner .date-text{font-family:var(--font-head);font-size:20px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin:0}
+.date-banner .location-text{font-family:var(--font-body);font-size:15px;color:var(--copper);margin-top:4px;font-weight:500}
+
+/* Partners strip */
+.partners{background:var(--cream-2);padding:48px 0}
+.partners-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;text-align:center}
+.partners-grid .label{font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--grey);margin-bottom:10px}
+.partners-grid .name{font-family:var(--font-head);font-size:18px;color:var(--brown-ink);font-weight:600}
+
+/* Stats */
+.stats{background:var(--copper);padding:64px 0;color:var(--white)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:center}
+.stats-grid .num{font-family:var(--font-head);font-size:48px;font-weight:800;display:block;line-height:1}
+.stats-grid .lbl{font-size:13px;font-weight:500;text-transform:uppercase;letter-spacing:.1em;opacity:.95;margin-top:8px;display:block}
+
+/* Sections */
+.section{padding:96px 0}
+.section-cream{background:var(--cream)}
+.section-white{background:var(--white)}
+.section-head{max-width:760px;margin-bottom:56px}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+
+/* Grids & Cards */
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.pillar{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:36px 32px;transition:all .3s}
+.pillar:hover{border-color:var(--copper);transform:translateY(-4px);box-shadow:0 12px 32px rgba(74,31,11,.06)}
+.pillar .num{font-family:var(--font-head);font-size:38px;font-weight:800;color:var(--copper);line-height:1;margin-bottom:16px}
+.pillar h3{margin-bottom:12px;font-size:22px}
+.pillar p{font-size:15px;margin:0}
+
+/* Placeholders */
+.ph-box{background:#EAE3DA;border:1px dashed #C4B5A5;display:flex;align-items:center;justify-content:center;color:var(--grey);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;text-align:center;padding:20px;width:100%;min-height:200px;border-radius:var(--radius)}
+
+/* Checklists */
+.checklist{list-style:none}
+.checklist li{padding-left:28px;position:relative;margin-bottom:12px;font-size:16px}
+.checklist li::before{content:'';position:absolute;left:0;top:9px;width:8px;height:8px;background:var(--copper);border-radius:50%}
+
+/* CTA */
+.cta{background:var(--brown);padding:96px 0;text-align:center;color:var(--cream)}
+.cta h2{color:var(--cream);margin-bottom:20px}
+.cta p{color:#D6C8B9;max-width:640px;margin:0 auto 32px}
+.cta .btn-group{justify-content:center}
+
+/* Page Header (inner pages) */
+.page-header{background:var(--brown);color:var(--cream);padding:96px 0 88px}
+.page-header h1{color:var(--cream);margin-bottom:20px;max-width:900px}
+.page-header p{color:#D6C8B9;font-size:19px;max-width:780px}
+
+/* Forms */
+.form-group{margin-bottom:20px}
+.form-group label{display:block;font-size:14px;font-weight:600;color:var(--brown-ink);margin-bottom:8px}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:var(--radius);font-family:var(--font-body);font-size:15px;background:var(--white);color:var(--brown-ink)}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{outline:none;border-color:var(--copper)}
+.form-group textarea{min-height:150px;resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+
+/* Event Info Bar (Venue/Visit) */
+.event-info{background:var(--cream-2);padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.event-info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.event-info-grid .lbl{font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--grey);margin-bottom:4px}
+.event-info-grid .val{font-family:var(--font-head);font-size:18px;color:var(--brown-ink);font-weight:700}
+
+/* Footer */
+.footer{background:var(--brown-ink);color:#A6988A;padding:72px 0 32px;font-size:15px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer h4{color:var(--cream);font-family:var(--font-body);font-size:12px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px;font-weight:700}
+.footer ul{list-style:none}
+.footer li{margin-bottom:10px}
+.footer a{color:#A6988A}
+.footer a:hover{color:var(--copper)}
+.footer-bottom{border-top:1px solid #3D1A08;padding-top:24px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* Responsive */
+@media(max-width:960px){
+  .header-inner{height:70px}
+  .menu-toggle{display:block}
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--white);flex-direction:column;align-items:stretch;padding:16px 24px 24px;gap:0;border-bottom:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav a:last-child{border-bottom:none}
+  .nav .btn{margin-top:16px;text-align:center}
+
+  .hero{min-height:60vh}
+  .hero h1{font-size:42px}
+  .hero-inner{padding:80px 0 60px}
+
+  h1{font-size:36px} h2{font-size:30px} h3{font-size:22px}
+  .grid-4,.grid-3{grid-template-columns:1fr 1fr}
+  .grid-2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:40px}
+  .partners-grid{grid-template-columns:1fr;gap:24px}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:32px}
+  .stats-grid .num{font-size:36px}
+  .event-info-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr;gap:32px}
+  .footer-bottom{flex-direction:column;gap:8px}
+  .section{padding:64px 0}
+  .page-header{padding:64px 0 56px}
+  .form-row{grid-template-columns:1fr}
+  .btn-group{flex-direction:column;align-items:stretch}
+  .btn-group .btn{width:100%}
+}
+@media(max-width:520px){
+  .hero h1{font-size:32px}
+  h2{font-size:26px}
+  .grid-4,.grid-3{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr}
+}
+
+/* ---------- Spacing Fixes ---------- */
+.section { padding: 80px 0; }
+.section + .section { padding-top: 0; } /* Prevents double-padding between sections */
+.date-banner + .section { padding-top: 80px; } /* Ensure spacing after the date banner */
+
+/* Remove margin from last paragraphs in blocks to prevent extra space */
+.section p:last-child,
+.split p:last-child,
+.section-head p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- GMS Event Logo Styling ---------- */
+.logo-text-sub {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.logo-text-sub strong {
+  font-weight: 800;
+  letter-spacing: 0;
+}
+/* Remove the old red-x hover effect since we're not using it anymore */
+.logo-text-sub .red-x {
+  color: inherit !important;
+}
+
+/* ---------- GMS Event Logo Refinements ---------- */
+.logo-text-sub {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #111;
+}
+.logo-text-sub strong {
+  font-weight: 800;
+  font-family: var(--font-head); /* Use the Plus Jakarta Sans for that bold impact */
+  letter-spacing: 0;
+}
+
+/* ---------- 'by GMS' Logo Refinements ---------- */
+.logo-text-sub {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: none; /* Removed uppercase so 'by' looks natural */
+  color: #111;
+}
+.logo-text-sub strong {
+  font-weight: 800;
+  font-family: var(--font-head);
+  letter-spacing: -0.01em;
+}
+
+/* ---------- Moving Announcement Bar ---------- */
+.announcement-bar {
+  position: relative;
+  z-index: 101;
+  width: 100%;
+  overflow: hidden;
+  background: var(--copper); /* Using brand copper instead of orange */
+  color: var(--white);
+}
+.announcement-track {
+  display: flex;
+  width: max-content;
+  min-width: 100%;
+  animation: marquee-scroll 34s linear infinite;
+}
+.announcement-bar:hover .announcement-track {
+  animation-play-state: paused;
+}
+.announcement-group {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+}
+.announcement-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 24px;
+  white-space: nowrap;
+}
+.announcement-item span, .announcement-item a {
+  font-family: var(--font-body);
+  font-size: 13px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: inherit;
+}
+.announcement-item a {
+  font-weight: 700;
+}
+.announcement-item a:hover {
+  opacity: 0.75;
+}
+.dot {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--brown-ink);
+  margin: 0 12px;
+}
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ---------- New Logo Lockup ---------- */
+.logo-date {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 8px;
+  background: var(--brown);
+  color: var(--copper);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+.footer .logo-date {
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+}
+
+/* ---------- Moving Announcement Bar ---------- */
+.announcement-bar {
+  position: relative;
+  z-index: 101;
+  width: 100%;
+  overflow: hidden;
+  background: var(--copper); /* Using brand copper instead of orange */
+  color: var(--white);
+}
+.announcement-track {
+  display: flex;
+  width: max-content;
+  min-width: 100%;
+  animation: marquee-scroll 34s linear infinite;
+}
+.announcement-bar:hover .announcement-track {
+  animation-play-state: paused;
+}
+.announcement-group {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+}
+.announcement-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 24px;
+  white-space: nowrap;
+}
+.announcement-item span, .announcement-item a {
+  font-family: var(--font-body);
+  font-size: 13px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: inherit;
+}
+.announcement-item a {
+  font-weight: 700;
+}
+.announcement-item a:hover {
+  opacity: 0.75;
+}
+.dot {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--brown-ink);
+  margin: 0 12px;
+}
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ---------- New Logo Lockup ---------- */
+.logo-date {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 8px;
+  background: var(--brown);
+  color: var(--copper);
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+.footer .logo-date {
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+}
+
+/* ---------- Inline Logo with Date ---------- */
+.logo-recreated {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-decoration: none;
+  gap: 4px;
+}
+.logo-top-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.logo-text-main {
+  font-family: var(--font-head);
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--brown);
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+.logo-divider {
+  color: var(--copper);
+  font-weight: 300;
+  font-size: 20px;
+}
+.logo-date-inline {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--copper);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.logo-text-sub {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  color: #111;
+  line-height: 1;
+  margin-top: 2px;
+}
+.logo-text-sub strong {
+  font-weight: 800;
+  font-family: var(--font-head);
+}
+
+/* Mobile adjustments */
+@media (max-width: 520px) {
+  .logo-text-main { font-size: 22px; }
+  .logo-date-inline { font-size: 10px; }
+  .logo-divider { font-size: 16px; }
+  .logo-text-sub { font-size: 10px; }
+}
+
+/* ---------- Logo Size Adjustments ---------- */
+.logo-text-main {
+  font-size: 32px; /* Increased from 26px */
+}
+.logo-date-inline {
+  font-size: 16px; /* Increased from 13px */
+  font-weight: 800;
+}
+.logo-divider {
+  font-size: 24px;
+}
+.logo-text-sub {
+  font-size: 14px; /* Increased from 12px */
+  margin-top: 4px;
+}
+
+@media (max-width: 520px) {
+  .logo-text-main { font-size: 24px; }
+  .logo-date-inline { font-size: 12px; }
+  .logo-divider { font-size: 18px; }
+  .logo-text-sub { font-size: 11px; }
+}
+
+/* ---------- Revert Logo Size, Enlarge Date Only ---------- */
+.logo-text-main {
+  font-size: 26px; /* Back to original */
+}
+.logo-date-inline {
+  font-size: 16px; /* Bigger date */
+  font-weight: 800; /* Heavier weight */
+  letter-spacing: 0.02em;
+}
+.logo-divider {
+  font-size: 20px; /* Back to original */
+}
+.logo-text-sub {
+  font-size: 12px; /* Back to original */
+  margin-top: 2px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 520px) {
+  .logo-text-main { font-size: 22px; }
+  .logo-date-inline { font-size: 13px; }
+  .logo-divider { font-size: 16px; }
+  .logo-text-sub { font-size: 10px; }
+}
+
+/* ---------- Tighten Logo Gap ---------- */
+.logo-recreated {
+  gap: 0px !important; /* Remove gap between the top row and subtext */
+}
+.logo-text-sub {
+  margin-top: 0px !important; /* Remove top margin */
+  line-height: 1.1;
+}
+
+/* ---------- Image Hero Override ---------- */
+.hero {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 75vh; /* Slightly shorter than the video */
+}
+.hero h1 {
+  font-size: 64px;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+@media (max-width: 768px) {
+  .hero h1 { font-size: 42px; }
+  .hero { min-height: 60vh; }
+}
