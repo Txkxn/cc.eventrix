@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coffee Connect Middle East 2027 - Event Brochure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* --- PRINT SETUP --- */
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #333; /* Dark background for screen viewing */
+    color: #3A2E26;
+    -webkit-print-color-adjust: exact;
+  }
+
+  /* --- A4 PAGE CANVAS --- */
+  .page {
+    width: 210mm;
+    height: 297mm;
+    background: #F9F8F6; /* Brand Cream */
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* --- BRAND COLORS --- */
+  :root {
+    --brown: #4A1F0B;
+    --brown-ink: #2E1103;
+    --copper: #C58B5C;
+    --cream: #F9F8F6;
+    --white: #FFFFFF;
+  }
+
+  /* --- TYPOGRAPHY --- */
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--brown-ink);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  p {
+    font-size: 11pt;
+    line-height: 1.6;
+    margin-bottom: 12px;
+  }
+
+  /* --- PAGE 1: COVER --- */
+  .cover-img {
+    position: absolute;
+    inset: 0;
+    background: url('assets/SkandiaShafer_SCA_EXPO_4.8_2E2A4576+copy.jpg') center/cover no-repeat;
+    z-index: 1;
+  }
+  .cover-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(20,8,3,0.95) 0%, rgba(20,8,3,0.4) 60%, rgba(20,8,3,0.2) 100%);
+    z-index: 2;
+  }
+  .cover-content {
+    position: relative;
+    z-index: 3;
+    padding: 40px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: var(--white);
+  }
+  .cover-logo {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 32pt;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+  .cover-logo span { color: var(--copper); }
+  .cover-date {
+    font-size: 16pt;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.1em;
+    margin-top: 8px;
+    display: block;
+  }
+  .cover-title h1 {
+    color: var(--white);
+    font-size: 48pt;
+    max-width: 80%;
+    margin-bottom: 24px;
+  }
+  .cover-footer {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .cover-details p { margin: 0; font-size: 12pt; color: #ddd; }
+  .cover-details strong { color: var(--white); }
+  .organised-by {
+    font-size: 10pt;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  /* --- INNER PAGE LAYOUT --- */
+  .page-inner {
+    padding: 40px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .page-header {
+    border-bottom: 2px solid var(--copper);
+    padding-bottom: 16px;
+    margin-bottom: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .page-header h2 {
+    font-size: 32pt;
+    margin: 0;
+  }
+  .page-header .logo-small {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14pt;
+    font-weight: 800;
+    color: var(--brown);
+  }
+
+  /* --- GRID LAYOUTS --- */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-bottom: 32px;
+  }
+  .grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  /* --- COMPONENTS --- */
+  .box {
+    background: var(--white);
+    padding: 24px;
+    border-radius: 8px;
+    border-top: 4px solid var(--copper);
+  }
+  .box h3 {
+    font-size: 14pt;
+    margin-bottom: 12px;
+  }
+  .list {
+    list-style: none;
+  }
+  .list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 8px;
+    font-size: 10pt;
+    line-height: 1.4;
+  }
+  .list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 6px;
+    height: 6px;
+    background: var(--copper);
+    border-radius: 50%;
+  }
+  .stats-band {
+    background: var(--copper);
+    color: var(--white);
+    padding: 24px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-bottom: 32px;
+  }
+  .stat-item .num {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 32pt;
+    font-weight: 800;
+    display: block;
+  }
+  .stat-item .lbl {
+    font-size: 9pt;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  /* --- PRICING TABLE --- */
+  .pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+  }
+  .pricing-table th {
+    background: var(--brown);
+    color: var(--white);
+    padding: 12px;
+    text-align: left;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  .pricing-table td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #E6DFD6;
+    font-size: 11pt;
+  }
+  .pricing-table tr:nth-child(even) { background: rgba(0,0,0,0.02); }
+  .price-highlight { color: var(--brown); font-weight: 700; }
+
+  .contact-box {
+    background: var(--brown);
+    color: var(--white);
+    padding: 32px;
+    border-radius: 8px;
+    margin-top: auto;
+  }
+  .contact-box h3 { color: var(--copper); margin-bottom: 16px; }
+  .contact-box p { margin: 0; color: #D6C8B9; font-size: 11pt; }
+
+  @media print {
+    body { background: none; }
+    .page { margin: 0; box-shadow: none; page-break-after: always; }
+    .page:last-child { page-break-after: auto; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1: COVER ================= -->
+<div class="page">
+  <div class="cover-img"></div>
+  <div class="cover-overlay"></div>
+  <div class="cover-content">
+    <div>
+      <div class="cover-logo">Coffee Connect <span>|</span></div>
+      <span class="cover-date">13–15 OCTOBER 2027</span>
+    </div>
+    
+    <div class="cover-title">
+      <h1>Connecting the Global Coffee Industry with the Middle East</h1>
+    </div>
+
+    <div class="cover-footer">
+      <div class="cover-details">
+        <p><strong>Expo Centre Sharjah</strong><br>United Arab Emirates</p>
+        <p style="margin-top: 8px; font-size: 10pt;">Trade Professionals Only</p>
+      </div>
+      <div class="organised-by">
+        Organised by <strong>GMS Events</strong>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PAGE 2: ABOUT ================= -->
+<div class="page">
+  <div class="page-inner">
+    <div class="page-header">
+      <h2>About the Exhibition</h2>
+      <div class="logo-small">Coffee Connect</div>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <h3 style="font-size: 18pt; margin-bottom: 16px;">Where Origin Meets Opportunity</h3>
+        <p>Coffee Connect Middle East is a dedicated international business platform designed to connect coffee-producing nations with the rapidly evolving coffee markets of the Middle East.</p>
+        <p>As coffee consumption, specialty cafés and premium hospitality experiences continue to gain momentum across the GCC, the region presents significant opportunities for international producers, exporters, manufacturers and brands.</p>
+        <p>Hosted at Expo Centre Sharjah, the exhibition brings together the entire coffee value chain — a dynamic marketplace for sourcing, business development, knowledge exchange and industry networking.</p>
+      </div>
+      <div>
+        <h3 style="font-size: 14pt; margin-bottom: 16px; color: var(--copper);">Key Objectives</h3>
+        <ul class="list" style="margin-bottom: 24px;">
+          <li>Promote global coffee trade and export opportunities.</li>
+          <li>Highlight innovation in roasting, equipment, and packaging.</li>
+          <li>Facilitate B2B matchmaking and strategic partnerships.</li>
+          <li>Support SMEs and startups in accessing regional markets.</li>
+        </ul>
+        <img src="assets/Caffe-Society-3.jpg" style="width: 100%; height: 180px; object-fit: cover; border-radius: 8px;">
+      </div>
+    </div>
+
+    <div class="stats-band">
+      <div class="stat-item"><span class="num">3</span><span class="lbl">Days</span></div>
+      <div class="stat-item"><span class="num">5,000+</span><span class="lbl">Trade Buyers</span></div>
+      <div class="stat-item"><span class="num">200+</span><span class="lbl">Brands</span></div>
+      <div class="stat-item"><span class="num">30+</span><span class="lbl">Countries</span></div>
+    </div>
+
+    <div class="box" style="margin-top: auto;">
+      <h3>The Four Pillars of Coffee Connect</h3>
+      <div class="grid-4" style="margin-bottom: 0; gap: 24px;">
+        <div>
+          <strong style="display: block; font-size: 11pt; margin-bottom: 4px;">1. Trade Exhibition</strong>
+          <p style="font-size: 9pt; margin: 0;">A comprehensive showcase of the global coffee industry, from green beans to finished equipment.</p>
+        </div>
+        <div>
+          <strong style="display: block; font-size: 11pt; margin-bottom: 4px;">2. International Conference</strong>
+          <p style="font-size: 9pt; margin: 0;">Insights from industry leaders on emerging market opportunities and global trade.</p>
+        </div>
+        <div>
+          <strong style="display: block; font-size: 11pt; margin-bottom: 4px;">3. Panel Discussions</strong>
+          <p style="font-size: 9pt; margin: 0;">Deep dives into sourcing, sustainability, supply chain, and GCC café expansion.</p>
+        </div>
+        <div>
+          <strong style="display: block; font-size: 11pt; margin-bottom: 4px;">4. Barista Competitions</strong>
+          <p style="font-size: 9pt; margin: 0;">Live demonstrations of espresso extraction, latte art, and signature beverages.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PAGE 3: PROFILES ================= -->
+<div class="page">
+  <div class="page-inner">
+    <div class="page-header">
+      <h2>Exhibition Profile</h2>
+      <div class="logo-small">Coffee Connect</div>
+    </div>
+
+    <p style="font-size: 12pt; margin-bottom: 24px;">Coffee Connect Middle East welcomes businesses from across the coffee value chain and allied industries.</p>
+
+    <div class="grid-2">
+      <div class="box">
+        <h3>Coffee Producers & Roasters</h3>
+        <ul class="list">
+          <li>Green coffee beans and coffee estates</li>
+          <li>Single-origin and specialty coffee</li>
+          <li>Roasted coffee and commercial blends</li>
+          <li>Instant, soluble and decaffeinated coffee</li>
+          <li>Coffee exporters and international coffee boards</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Machinery & Equipment</h3>
+        <ul class="list">
+          <li>Commercial espresso machines</li>
+          <li>Industrial and specialty coffee roasters</li>
+          <li>Coffee grinders and brewing equipment</li>
+          <li>Batch brewers and filtration systems</li>
+          <li>Vending machines and automated solutions</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Ingredients & Allied Products</h3>
+        <ul class="list">
+          <li>Coffee syrups, sauces and flavourings</li>
+          <li>Dairy and plant-based milk alternatives</li>
+          <li>Cocoa, chocolate and artisanal teas</li>
+          <li>Bakery and café food products</li>
+          <li>Café ingredients and consumables</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Packaging & Technology</h3>
+        <ul class="list">
+          <li>Sustainable coffee packaging</li>
+          <li>Coffee cups, lids, valves and pouches</li>
+          <li>Café management and POS software</li>
+          <li>Inventory and supply chain management</li>
+          <li>Smart coffee technology and automation</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <h3 style="font-size: 16pt; margin-bottom: 16px;">Why Participate?</h3>
+      <div class="grid-2" style="margin-bottom: 0;">
+        <div>
+          <strong style="color: var(--copper); font-size: 11pt; text-transform: uppercase; letter-spacing: 0.05em;">For Exhibitors</strong>
+          <ul class="list" style="margin-top: 12px;">
+            <li>Direct access to key GCC buyers and distributors.</li>
+            <li>Launch new products to a targeted trade audience.</li>
+            <li>Explore distribution and partnership opportunities.</li>
+            <li>Position your brand at the centre of regional trade.</li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color: var(--copper); font-size: 11pt; text-transform: uppercase; letter-spacing: 0.05em;">For Visitors</strong>
+          <ul class="list" style="margin-top: 12px;">
+            <li>Source new products, machinery, and ingredients.</li>
+            <li>Meet international suppliers and producers.</li>
+            <li>Discover the latest trends in specialty coffee.</li>
+            <li>Network with industry leaders and innovators.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PAGE 4: PRICING & CONTACT ================= -->
+<div class="page">
+  <div class="page-inner">
+    <div class="page-header">
+      <h2>Exhibition Space & Pricing</h2>
+      <div class="logo-small">Coffee Connect</div>
+    </div>
+
+    <p style="margin-bottom: 24px;">Exhibition space is allocated on a first-come, first-served basis, subject to availability.</p>
+
+    <table class="pricing-table">
+      <thead>
+        <tr>
+          <th>Package</th>
+          <th>Location</th>
+          <th>Price (AED)</th>
+          <th>Price (USD)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Shell Scheme</strong><br><span style="font-size: 9pt; color: #666;">Includes walls, carpet, fascia, and power</span></td>
+          <td>Standard</td>
+          <td class="price-highlight">AED 550 / sqm</td>
+          <td class="price-highlight">$150 / sqm</td>
+        </tr>
+        <tr>
+          <td><strong>Raw Space</strong><br><span style="font-size: 9pt; color: #666;">Bare floor space (min 36 sqm)</span></td>
+          <td>Non-Prime</td>
+          <td class="price-highlight">AED 1,500 / sqm</td>
+          <td class="price-highlight">$410 / sqm</td>
+        </tr>
+        <tr>
+          <td><strong>Raw Space</strong><br><span style="font-size: 9pt; color: #666;">Bare floor space (min 36 sqm)</span></td>
+          <td>Prime Location</td>
+          <td class="price-highlight">AED 1,600 / sqm</td>
+          <td class="price-highlight">$440 / sqm</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div style="display: flex; gap: 24px; margin-bottom: 40px;">
+      <div class="box" style="flex: 1; border-top-color: var(--brown);">
+        <h3 style="font-size: 12pt;">Additional Options</h3>
+        <ul class="list">
+          <li>Customised Country Pavilions</li>
+          <li>Group and Association Participation</li>
+          <li>Sponsorship and Branding Opportunities</li>
+        </ul>
+      </div>
+      <div class="box" style="flex: 1; border-top-color: var(--brown);">
+        <h3 style="font-size: 12pt;">Important Notes</h3>
+        <ul class="list">
+          <li>All prices are exclusive of 5% VAT.</li>
+          <li>Space is confirmed only upon receipt of a signed contract and deposit.</li>
+          <li>Custom stand designs are subject to organiser approval.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="contact-box">
+      <h3>Secure Your Space Today</h3>
+      <p>For stand bookings, country pavilions, and sponsorship enquiries, contact our team:</p>
+      <div style="display: flex; justify-content: space-between; margin-top: 24px;">
+        <div>
+          <p style="font-size: 14pt; font-weight: 700; color: var(--white); margin-bottom: 4px;">GMS Events</p>
+          <p>GMS Exhibitions & Consultancy FZE</p>
+        </div>
+        <div style="text-align: right;">
+          <p>+971 4 324 2801</p>
+          <p>admin@gmseventsuae.com</p>
+          <p>www.gmseventsuae.com</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
