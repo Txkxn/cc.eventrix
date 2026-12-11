@@ -577,3 +577,35 @@ p{margin-bottom:1em}
   /* Adjust this value: increase if the form is hidden under the header, decrease if it's too low */
   scroll-margin-top: 100px; 
 }
+
+/* ---------- Global 110% Scale Simulation ---------- */
+html {
+  font-size: 17.6px; /* 16px * 1.1 */
+}
+body {
+  font-size: 1.0625rem; /* ~17px */
+}
+:root {
+  --max: 1320px; /* Increased from 1200px to fill the screen more */
+}
+
+/* Scale up specific hardcoded font sizes */
+h1 { font-size: 60px; }
+h2 { font-size: 46px; }
+h3 { font-size: 28px; }
+p, .lead { font-size: 1.1em; }
+.btn { font-size: 16px; padding: 17px 35px; }
+
+/* Increase the height of the header slightly to accommodate the larger logo */
+.header-inner { height: 95px; }
+
+/* Make the hero text larger */
+.hero h1 { font-size: 70px; }
+
+/* Mobile adjustments to prevent overflow */
+@media (max-width: 960px) {
+  h1 { font-size: 40px; }
+  h2 { font-size: 34px; }
+  .hero h1 { font-size: 46px; }
+  .header-inner { height: 75px; }
+}
