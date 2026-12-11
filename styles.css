@@ -548,3 +548,32 @@ p{margin-bottom:1em}
   padding-top: 40px !important;
   padding-bottom: 40px !important; /* Keep bottom tight too for consistency */
 }
+
+/* ---------- Tightened Nav to fit 8 links ---------- */
+.nav {
+  gap: 20px; /* Reduced from 32px */
+}
+.nav a {
+  font-size: 14px; /* Slightly smaller */
+  white-space: nowrap;
+}
+.nav .btn {
+  padding: 10px 18px; /* Slightly smaller button */
+  font-size: 13px;
+}
+
+/* On tablets/medium screens, we hide the extra links rather than break the layout */
+@media (max-width: 1150px) and (min-width: 961px) {
+  .nav {
+    gap: 12px;
+  }
+  .nav a {
+    font-size: 13px;
+  }
+}
+
+/* ---------- Fix Form Anchor Position ---------- */
+#enquiry {
+  /* Adjust this value: increase if the form is hidden under the header, decrease if it's too low */
+  scroll-margin-top: 100px; 
+}
